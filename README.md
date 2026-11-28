@@ -70,6 +70,8 @@ A Chrome extension built around a popup, a page content script, and a background
 
 <!-- activity:start -->
 
+- 2026-11-28 · Updated an issue in [kornia/kornia](https://github.com/kornia/kornia)
+- 2026-11-28 · Updated an issue in [kornia/kornia](https://github.com/kornia/kornia)
 - 2026-11-24 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
 - 2026-11-23 · Reviewed a pull request in [kornia/kornia](https://github.com/kornia/kornia)
 - 2026-11-22 · Updated a pull request in [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend)
@@ -78,8 +80,6 @@ A Chrome extension built around a popup, a page content script, and a background
 - 2026-11-20 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
 - 2026-11-20 · Pushed to [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
 - 2026-11-20 · Created a branch, tag, or repository in [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
-- 2026-11-20 · Pushed to [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
-- 2026-11-20 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
 
 <!-- activity:end -->
 
