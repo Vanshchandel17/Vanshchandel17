@@ -47,9 +47,9 @@ A Chrome extension built around a popup, a page content script, and a background
 
 | Repository | Description | Last push (UTC) |
 | :--- | :--- | :--- |
-| [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia) (fork) | 🐍 Geometric Computer Vision Library for Spatial AI | 2026-11-29 |
+| [Vanshchandel17/openfoodfacts-explorer](https://github.com/Vanshchandel17/openfoodfacts-explorer) (fork) | The next-generation frontend for OpenFoodFacts, made with SvelteKit | 2026-12-02 |
+| [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia) (fork) | 🐍 Geometric Computer Vision Library for Spatial AI | 2026-12-02 |
 | [Vanshchandel17/open-prices-frontend](https://github.com/Vanshchandel17/open-prices-frontend) (fork) | A vue.js frontend for Open Prices | 2026-11-22 |
-| [Vanshchandel17/openfoodfacts-explorer](https://github.com/Vanshchandel17/openfoodfacts-explorer) (fork) | The next-generation frontend for OpenFoodFacts, made with SvelteKit | 2026-11-19 |
 | [Vanshchandel17/picocli](https://github.com/Vanshchandel17/picocli) (fork) | Picocli is a modern framework for building powerful, user-friendly, GraalVM-enabled command line apps with ease. It supports colors, autocompletion, subcommands, and more. In 1 source file so apps can include as source &#38; avoid adding a dependency. Written in Java, usable from Groovy, Kotlin, Scala, etc. | 2026-11-18 |
 | [Vanshchandel17/checkstyle](https://github.com/Vanshchandel17/checkstyle) (fork) | Checkstyle is a development tool to help programmers write Java code that adheres to a coding standard. By default it supports the Google Java Style Guide and Sun Code Conventions, but is highly configurable. It can be invoked with an ANT task and a command line program. | 2026-11-18 |
 | [Vanshchandel17/commons-validator](https://github.com/Vanshchandel17/commons-validator) (fork) | Apache Commons Validator | 2026-11-17 |
@@ -70,16 +70,16 @@ A Chrome extension built around a popup, a page content script, and a background
 
 <!-- activity:start -->
 
+- 2026-12-03 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
+- 2026-12-02 · Pushed to [Vanshchandel17/openfoodfacts-explorer](https://github.com/Vanshchandel17/openfoodfacts-explorer)
+- 2026-12-02 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
+- 2026-12-02 · Pushed to [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
+- 2026-12-02 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
+- 2026-12-02 · Created a branch, tag, or repository in [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
 - 2026-11-30 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
 - 2026-11-29 · Pushed to [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
 - 2026-11-29 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
 - 2026-11-29 · Created a branch, tag, or repository in [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia)
-- 2026-11-29 · Commented in [kornia/kornia](https://github.com/kornia/kornia)
-- 2026-11-28 · Updated an issue in [kornia/kornia](https://github.com/kornia/kornia)
-- 2026-11-28 · Updated an issue in [kornia/kornia](https://github.com/kornia/kornia)
-- 2026-11-24 · Updated a pull request in [kornia/kornia](https://github.com/kornia/kornia)
-- 2026-11-23 · Reviewed a pull request in [kornia/kornia](https://github.com/kornia/kornia)
-- 2026-11-22 · Updated a pull request in [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend)
 
 <!-- activity:end -->
 
@@ -89,6 +89,7 @@ A Chrome extension built around a popup, a page content script, and a background
 
 <!-- merged:start -->
 
+- [kornia/kornia](https://github.com/kornia/kornia) · [#6997 · docs&#40;geometry&#41;: clarify cached depth ray units](https://github.com/kornia/kornia/pull/6997)
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6975 · docs&#40;camera&#41;: clarify unproject&#95;points depth broadcasting](https://github.com/kornia/kornia/pull/6975)
 - [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) · [#702 · Show --agent in the init command summary](https://github.com/Cygnux-Labs/Tracekit/pull/702)
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6863 · docs: explain reconstruction for batched line-plane intersections](https://github.com/kornia/kornia/pull/6863)
@@ -105,6 +106,7 @@ A Chrome extension built around a popup, a page content script, and a background
 
 <!-- open:start -->
 
+- [kornia/kornia](https://github.com/kornia/kornia) · [#6998 · docs&#40;geometry&#41;: explain unproject&#95;meshgrid device default](https://github.com/kornia/kornia/pull/6998)
 - [openfoodfacts/openfoodfacts-explorer](https://github.com/openfoodfacts/openfoodfacts-explorer) · [#2221 · fix&#40;facets&#41;: show readable tag names on facet pages](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2221)
 - [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend) · [#2551 · fix: link to original proofs from price validation](https://github.com/openfoodfacts/open-prices-frontend/pull/2551) (draft)
 - [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend) · [#2543 · feat: show optional proof previews on product price lists](https://github.com/openfoodfacts/open-prices-frontend/pull/2543)
