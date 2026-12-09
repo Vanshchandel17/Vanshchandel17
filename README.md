@@ -112,7 +112,6 @@ A Chrome extension built around a popup, a page content script, and a background
 - [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend) · [#2543 · feat: show optional proof previews on product price lists](https://github.com/openfoodfacts/open-prices-frontend/pull/2543)
 - [apache/commons-validator](https://github.com/apache/commons-validator) · [#448 · &#91;javadoc&#93; Clarify ISSN EAN-13 extraction failure contract](https://github.com/apache/commons-validator/pull/448)
 - [google/truth](https://github.com/google/truth) · [#1723 · Clarify equality for lists containing arrays](https://github.com/google/truth/pull/1723)
-- [google/guava](https://github.com/google/guava) · [#8829 · Add usage examples to UrlEscapers Javadoc](https://github.com/google/guava/pull/8829)
 - [remkop/picocli](https://github.com/remkop/picocli) · [#2545 · &#91;&#35;2496&#93; Document collecting missing and unmatched argument errors](https://github.com/remkop/picocli/pull/2545)
 
 [View all open upstream PRs](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Aopen+author%3AVanshchandel17+-user%3AVanshchandel17&type=pullrequests)
