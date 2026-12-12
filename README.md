@@ -91,7 +91,6 @@ A Chrome extension built around a popup, a page content script, and a background
 
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6997 · docs&#40;geometry&#41;: clarify cached depth ray units](https://github.com/kornia/kornia/pull/6997)
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6975 · docs&#40;camera&#41;: clarify unproject&#95;points depth broadcasting](https://github.com/kornia/kornia/pull/6975)
-- [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit) · [#702 · Show --agent in the init command summary](https://github.com/Cygnux-Labs/Tracekit/pull/702)
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6863 · docs: explain reconstruction for batched line-plane intersections](https://github.com/kornia/kornia/pull/6863)
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6847 · docs: illustrate line-plane intersection and parallel fallback](https://github.com/kornia/kornia/pull/6847)
 - [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) · [#22391 · Issue &#35;20590: Add ParameterAssignmentCheck compact source coverage](https://github.com/checkstyle/checkstyle/pull/22391)
