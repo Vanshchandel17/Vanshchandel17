@@ -105,9 +105,9 @@ A Chrome extension built around a popup, a page content script, and a background
 
 <!-- open:start -->
 
+- [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend) · [#2551 · fix: link to original proofs from price validation](https://github.com/openfoodfacts/open-prices-frontend/pull/2551) (draft)
 - [kornia/kornia](https://github.com/kornia/kornia) · [#6998 · docs&#40;geometry&#41;: explain unproject&#95;meshgrid device default](https://github.com/kornia/kornia/pull/6998)
 - [openfoodfacts/openfoodfacts-explorer](https://github.com/openfoodfacts/openfoodfacts-explorer) · [#2221 · fix&#40;facets&#41;: show readable tag names on facet pages](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2221)
-- [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend) · [#2551 · fix: link to original proofs from price validation](https://github.com/openfoodfacts/open-prices-frontend/pull/2551) (draft)
 - [openfoodfacts/open-prices-frontend](https://github.com/openfoodfacts/open-prices-frontend) · [#2543 · feat: show optional proof previews on product price lists](https://github.com/openfoodfacts/open-prices-frontend/pull/2543)
 - [apache/commons-validator](https://github.com/apache/commons-validator) · [#448 · &#91;javadoc&#93; Clarify ISSN EAN-13 extraction failure contract](https://github.com/apache/commons-validator/pull/448)
 - [google/truth](https://github.com/google/truth) · [#1723 · Clarify equality for lists containing arrays](https://github.com/google/truth/pull/1723)
