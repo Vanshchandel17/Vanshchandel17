@@ -47,6 +47,7 @@ A Chrome extension built around a popup, a page content script, and a background
 
 | Repository | Description | Last push (UTC) |
 | :--- | :--- | :--- |
+| [Vanshchandel17/paidup](https://github.com/Vanshchandel17/paidup) | Track unpaid invoices and write payment reminders | 2026-12-22 |
 | [Vanshchandel17/openfoodfacts-explorer](https://github.com/Vanshchandel17/openfoodfacts-explorer) (fork) | The next-generation frontend for OpenFoodFacts, made with SvelteKit | 2026-12-02 |
 | [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia) (fork) | 🐍 Geometric Computer Vision Library for Spatial AI | 2026-12-02 |
 | [Vanshchandel17/open-prices-frontend](https://github.com/Vanshchandel17/open-prices-frontend) (fork) | A vue.js frontend for Open Prices | 2026-11-22 |
