@@ -47,6 +47,8 @@ A Chrome extension built around a popup, a page content script, and a background
 
 | Repository | Description | Last push (UTC) |
 | :--- | :--- | :--- |
+| [Vanshchandel17/os-notes-mcp](https://github.com/Vanshchandel17/os-notes-mcp) | MCP server that lets AI apps like Claude search and read your lecture slides. | 2026-12-25 |
+| [Vanshchandel17/os-notes-rag](https://github.com/Vanshchandel17/os-notes-rag) | Ask questions about your lecture slides. RAG built from scratch in Python, runs locally, scored on unseen questions. | 2026-12-25 |
 | [Vanshchandel17/paidup](https://github.com/Vanshchandel17/paidup) | Track unpaid invoices and write payment reminders | 2026-12-22 |
 | [Vanshchandel17/openfoodfacts-explorer](https://github.com/Vanshchandel17/openfoodfacts-explorer) (fork) | The next-generation frontend for OpenFoodFacts, made with SvelteKit | 2026-12-02 |
 | [Vanshchandel17/kornia](https://github.com/Vanshchandel17/kornia) (fork) | 🐍 Geometric Computer Vision Library for Spatial AI | 2026-12-02 |
